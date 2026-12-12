@@ -79,7 +79,7 @@ Repositories prefixed with **`blockchain-accelerator-`** are exercises from a bl
 
 ## 🛠️ Tech stack
 
-- **Smart contracts:** Solidity, Foundry (forge, fuzz and invariant testing), OpenZeppelin, Uniswap V2
+- **Smart contracts:** Solidity, Foundry (forge, fuzz and invariant testing), OpenZeppelin, Uniswap
 - **Tooling:** TypeScript, Node.js, pnpm, GitHub Actions
 - **Networks:** Ethereum, Arbitrum
 
